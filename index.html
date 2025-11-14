@@ -8,11 +8,42 @@
         Can I have a little JavaScript? 🥺 as a treat?
       </div>
     </noscript>
+
+      <!---->
+      <!--
     <div style="background-color:white;padding: 20px;border: 1px solid aqua;border-radius: 40px;">
       <div style="padding:40px; overflow:hidden; color:aqua; border: 1px solid aqua; border-radius:40px;">
         <h1>Loading...</h1>
       </div>
     </div>
+      -->
+      <!---->
+      <div style="background-color:white;padding: 20px;border: 1px solid aqua;border-radius: 10px;">
+      <div style="padding:40px; overflow:hidden; color:#333; border: 1px solid #333; border-radius:10px;">
+        <h1>create a VM</h1>
+          <code>
+              gcloud compute instances create INSTANCE-NAME \
+              --zone=ZONE \
+              --machine-type=e2-standard-2 \
+              --image=windows-server-2022-dc-v20251029 \
+              --image-project=windows-cloud
+          </code>
+        <h3>list available public images</h3>
+          <code>
+              gcloud compute images list
+          </code>
+        <h3>list available public images</h3>
+          <code>
+              gcloud compute machine-types list
+          </code>
+        <h3>get information about an instance</h3>
+          <code>
+              gcloud compute instances describe INSTANCE_NAME
+          </code>
+        <textarea rows="5" cols="33">rewrite the command here</textarea>
+      </div>
+    </div>
+  
   
 
 </body></html>
