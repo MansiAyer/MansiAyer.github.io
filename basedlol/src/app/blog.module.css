@@ -1,0 +1,27 @@
+.nav {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.center {
+  max-width: var(--max-width);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-content: flex-start;
+}
+
+.latestpost {
+  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  vertical-align: top;
+  max-width: 60%;
+}
+
+.sidelinks {
+  padding: 0rem 1.4rem;
+  margin: 0;
+  font-size: 0.9rem;
+  max-width: 30ch;
+  border-left: 1px solid #aaa;
+}
+
